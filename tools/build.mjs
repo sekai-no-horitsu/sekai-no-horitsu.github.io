@@ -122,7 +122,7 @@ for(const[f,ti,de,body,nav,js]of pages){fs.writeFileSync(p(f+'.html'),`<!DOCTYPE
 <title>${e(ti)}</title>
 <meta name="description" content="${e(de)}">
 <link rel="canonical" href="${url(f)}">
-${f==='index'?'<meta name="google-site-verification" content="FQY1LiQk3loY9rmecraOCPlqG025dPM8PkjrrfFOlTI">\n':''}<meta property="og:title" content="${e(ti)}"><meta property="og:description" content="${e(de)}"><meta property="og:url" content="${url(f)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${S}"><meta property="og:locale" content="ja_JP">
+${f==='index'?'<meta name="google-site-verification" content="FQY1LiQk3loY9rmecraOCPlqG025dPM8PkjrrfFOlTI">\n<meta name="msvalidate.01" content="86A1B258C1E88ED0B9D4003980CF8854">\n':''}<meta property="og:title" content="${e(ti)}"><meta property="og:description" content="${e(de)}"><meta property="og:url" content="${url(f)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${S}"><meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap">
 <link rel="stylesheet" href="style.css">${f==='index'?'<link rel="stylesheet" href="globe/globe.css">':''}
 </head><body><a class="skip" href="#m">本文へ</a>
