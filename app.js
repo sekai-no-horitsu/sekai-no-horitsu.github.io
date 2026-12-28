@@ -1,14 +1,16 @@
-// 国名の候補表示、確認日と番号の表示、「基本」だけの表示
+// 国名の候補と資料の検索、確認日と番号の表示、「基本」だけの表示
 {const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const jq=$('jq');if(jq){let D,hit=[],cur=-1;const jl=$('jl'),jn=$('jn');
- const load=()=>D||=fetch('jurisdictions.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>Object.entries(d.jur).map(([k,j])=>({k,j,n:[j.ja,j.o,j.en,...j.alias].flatMap(x=>[x,...x.split(' / ')]).map(norm)}))).catch(()=>{D=null;jn.textContent='候補を読み込めなかった。下の一覧から選んでほしい。';return[]});
+const jq=$('jq');if(jq){let D,hit=[],cur=-1,one=null;const jl=$('jl'),jn=$('jn');
+ const load=()=>D||=fetch('jurisdictions.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>Object.entries(d.jur).map(([k,j])=>({k,j,n:[j.ja,j.o,j.en,...j.alias].flatMap(x=>[x,...x.split(' / ')]).map(norm)}))).catch(()=>{D=null;jn.textContent='国名の候補を読み込めなかった。検索はできる。';return[]});
  const mark=i=>{cur=i;[...jl.children].forEach((x,n)=>x.setAttribute('aria-selected',n===i));i<0?jq.removeAttribute('aria-activedescendant'):(jq.setAttribute('aria-activedescendant','jo'+i),jl.children[i].scrollIntoView({block:'nearest'}))};
- const show=async()=>{const w=norm(jq.value.trim());if(!w){hit=[];jl.hidden=true;jq.setAttribute('aria-expanded',false);jn.textContent='';return}
-  const a=await load();if(norm(jq.value.trim())!==w)return;const sc=x=>x.n.includes(w)?0:x.n.some(y=>y.startsWith(w))?1:w.length>1&&x.n.some(y=>y.includes(w))?2:9;
-  hit=a.map(x=>[sc(x),x,Math.min(...x.n.filter(y=>y.includes(w)).map(y=>y.length))]).filter(x=>x[0]<9).sort((x,y)=>x[0]-y[0]||x[2]-y[2]).slice(0,10).map(x=>x[1]);
-  jl.innerHTML=hit.map((x,i)=>`<li role="option" id="jo${i}" aria-selected="false">${e(x.j.ja)}<small>${e(x.j.o)}</small></li>`).join('');jl.hidden=!hit.length;jq.setAttribute('aria-expanded',!!hit.length);cur=-1;jn.textContent=hit.length?`候補 ${hit.length}件。Enterで一番上の候補を開く。`:'該当なし。別の表記か、下の一覧から探してほしい。'};
- const open=i=>{if(hit[i])location.href=hit[i].k+'.html'};
- jq.addEventListener('focus',load);jq.addEventListener('input',show);jq.addEventListener('keydown',v=>{if(v.isComposing)return;if(v.key==='ArrowDown'||v.key==='ArrowUp'){if(!hit.length)return;v.preventDefault();jl.hidden=false;mark((cur+(v.key==='ArrowDown'?1:-1)+hit.length)%hit.length)}else if(v.key==='Enter'){v.preventDefault();open(Math.max(cur,0))}else if(v.key==='Escape'){jl.hidden=true;jq.setAttribute('aria-expanded',false)}});
+ const show=async()=>{const t=jq.value.trim(),w=norm(t);jn.textContent='';if(!w){hit=[];one=null;jl.hidden=true;jq.setAttribute('aria-expanded',false);return}
+  const a=await load();if(norm(jq.value.trim())!==w)return;const sc=x=>x.n.includes(w)?0:x.n.some(y=>y.startsWith(w))?1:w.length>1&&x.n.some(y=>y.includes(w))?2:9,
+  r=a.map(x=>[sc(x),x,Math.min(...x.n.filter(y=>y.includes(w)).map(y=>y.length))]).filter(x=>x[0]<9).sort((x,y)=>x[0]-y[0]||x[2]-y[2]),ex=r.filter(x=>!x[0]);one=ex.length===1?ex[0][1]:null;
+  hit=[...r.slice(0,7).map(x=>x[1]),null];
+  jl.innerHTML=hit.map((x,i)=>`<li role="option" id="jo${i}" aria-selected="false">${x?`${e(x.j.ja)}<small>${e(x.j.o)}</small>`:`「${e(t)}」で資料を検索`}</li>`).join('');jl.hidden=false;jq.setAttribute('aria-expanded',true);cur=-1};
+ // 候補の国を開く。最後の候補は、全資料の検索へ進む
+ const open=i=>{hit[i]?location.href=hit[i].k+'.html':jq.form.submit()};
+ jq.addEventListener('focus',load);jq.addEventListener('input',show);jq.addEventListener('keydown',v=>{if(v.isComposing)return;if(v.key==='ArrowDown'||v.key==='ArrowUp'){if(!hit.length)return;v.preventDefault();jl.hidden=false;mark((cur+(v.key==='ArrowDown'?1:-1)+hit.length)%hit.length)}else if(v.key==='Enter'){if(cur>=0&&!jl.hidden){v.preventDefault();open(cur)}else if(one){v.preventDefault();location.href=one.k+'.html'}}else if(v.key==='Escape'){jl.hidden=true;jq.setAttribute('aria-expanded',false)}});
  jl.addEventListener('mousedown',v=>{const l=v.target.closest('li');if(l){v.preventDefault();open([...jl.children].indexOf(l))}});jq.addEventListener('blur',()=>setTimeout(()=>{jl.hidden=true;jq.setAttribute('aria-expanded',false)},150));if(jq.value)show()}
 // 7つの升に説明を付ける
 const T=['現行法令','官報・公布','最上級審の判例','下級審の判例','議会資料','司法統計','公式の英訳'],G={s2:'公開',s1:'一部',sn:'未調査',sx:'要手動確認',sp:'法域ごと',se:'原文が英語'};
