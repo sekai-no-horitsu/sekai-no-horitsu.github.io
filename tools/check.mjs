@@ -23,7 +23,11 @@ const host=async a=>{let rb={ok:()=>true,delay:0},bad=0;try{const g=await get(ne
   if(!rb.ok(s.url)){out.push({id:s.id,date:DAY,res:'閲覧拒否',code:null,err:'robots.txt'});continue}
   if(bad>=4){out.push({id:s.id,date:DAY,res:'接続不可',code:null,err:'同じサイトで続けて失敗'});continue}
   await sleep(gap);const o=await one(s);bad=o.res==='接続不可'||o.res==='証明書'?bad+1:0;out.push(o)}};
-const Q=by.sort((a,b)=>b.length-a.length);await Promise.all(Array.from({length:PAR},async()=>{for(let h;h=Q.shift();)await host(h).catch(x=>console.error('点検の失敗',x))}));clearInterval(tick);
+const run=async g=>{const Q=g.sort((a,b)=>b.length-a.length);await Promise.all(Array.from({length:PAR},async()=>{for(let h;h=Q.shift();)await host(h).catch(x=>console.error('点検の失敗',x))}))};await run(by);
+// 前に開けたことがあるのに今回つながらなかったものだけ、間を空けて一度だけやり直す。一時的な不通を異常に数えないため。
+const lost=out.filter(o=>o.res==='接続不可'&&prev.get(o.id)?.lastok),ids=new Set(lost.map(o=>o.id));
+if(ids.size&&!LIM&&Date.now()-T0<MAXMS){console.log(`つながらなかった${ids.size}件をやり直す`);await sleep(6e5);for(let i=out.length-1;i>=0;i--)if(ids.has(out[i].id))out.splice(i,1);done-=ids.size;await run(Object.values(Object.groupBy(srcs.filter(x=>ids.has(x.id)),x=>new URL(x.url).host)))}
+clearInterval(tick);
 // 前回と比べて、調べるべきものを選ぶ
 const OK=new Set(['成功','転送']),UN=new Set(['閲覧拒否','サイト障害','証明書','接続不可','未実施']),S=new Map(D.S.map(x=>[x.id,x])),todo=[],nt=t=>(t||'').normalize('NFKC').replace(/[\d\s|\-–—:・]+/g,'').toLowerCase();
 for(const o of out){const q=prev.get(o.id),x=S.get(o.id);o.lastok=OK.has(o.res)?DAY:q?.lastok||null;o.fails=UN.has(o.res)?(q?.fails||0)+1:0;let w='';
