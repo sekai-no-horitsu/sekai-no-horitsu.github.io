@@ -102,7 +102,7 @@ page('reports',`観測記録『世界の法情報』｜${S}`,'世界の法情報
 `<h1>観測記録『世界の法情報』</h1><p class="lead">法令、判例、官報などが世界でどう公開され、それがどう変わるかを、毎月の点検で記録する。世界の側で起きた変化と、このサイトが新しく見つけただけのものとを分けて数える。</p>
 <section><h2>月刊の報告</h2><ul class="ls">${reps.map(f=>`<li><a href="report-${month(f)}.html">${e(/^# (.*)/m.exec(read('reports/'+f))[1])}</a></li>`).join('')}</ul></section>
 <section><h2>最近の変更</h2>${V.length?(()=>{const g=Object.entries(Object.groupBy(V.filter(v=>v.class!=='確認'),v=>v.target)),F=new Map(D.E.map(x=>[x.id,x]));const it=V.filter(v=>v.class!=='確認').toReversed().slice(0,40).map(v=>{const x=F.get(v.target)||D.E.find(x=>x.src===v.target),k=x?.j||v.target.split(':')[1];return `<li><small class="meta">${jd(v.date)}・${v.class}・${v.ev}</small>${J[k]?`<a href="${h(k)}">${e(J[k].ja)}</a>　`:''}${e(x?.ja||v.target.split(':')[2]||'')}<div class="n">${e(v.reason)}</div></li>`});return it.length?`<ul class="ls">${it.join('')}</ul>`:'<p>第3版の公開後、内容の変更はまだない。</p>'})():'<p>第3版の公開後、変更はまだない。</p>'}</section>
-<section><h2>研究用データ</h2><p>どれも特定のソフトがなくても読める形式で置く。出典は「世界の法律」とこのサイトのアドレス、取得日を示してほしい。リンク先の資料の権利は、それぞれの公開者にある。</p><ul class="ls"><li><a href="${encodeURI(CSVN)}" download>リンク一覧（CSV）</a><div class="n">今の全リンクを一行に一件で収める。表計算ソフトで開ける。</div></li><li><a href="${encodeURI('stats/月次統計.csv')}" download>月次統計（CSV）</a><div class="n">収録数、確認状況、公開状況7項目の集計。毎月一行ずつ増える。</div></li><li><a href="${REPO}/tree/main/data" target="_blank" rel="noopener">現在のデータ（JSON Lines）</a><div class="n">情報源、掲載、法域、公開状況の四つに分けたもの。情報源には変わらない番号を付ける。</div></li><li><a href="${REPO}/tree/main/history" target="_blank" rel="noopener">変更記録</a><div class="n">いつ、何を、なぜ変えたか。消した情報源も残す。</div></li><li><a href="${REPO}/tree/main/snapshots" target="_blank" rel="noopener">過去の時点のデータ</a><div class="n">第2.2版と、毎月の控え。</div></li></ul></section>
+<section><h2>研究用データ</h2><p>どれも特定のソフトがなくても読める形式で置く。出典は「世界の法律」とこのサイトのアドレス、取得日を示してください。リンク先の資料の権利は、それぞれの公開者にあります。</p><ul class="ls"><li><a href="${encodeURI(CSVN)}" download>リンク一覧（CSV）</a><div class="n">今の全リンクを一行に一件で収める。表計算ソフトで開ける。</div></li><li><a href="${encodeURI('stats/月次統計.csv')}" download>月次統計（CSV）</a><div class="n">収録数、確認状況、公開状況7項目の集計。毎月一行ずつ増える。</div></li><li><a href="${REPO}/tree/main/data" target="_blank" rel="noopener">現在のデータ（JSON Lines）</a><div class="n">情報源、掲載、法域、公開状況の四つに分けたもの。情報源には変わらない番号を付ける。</div></li><li><a href="${REPO}/tree/main/history" target="_blank" rel="noopener">変更記録</a><div class="n">いつ、何を、なぜ変えたか。消した情報源も残す。</div></li><li><a href="${REPO}/tree/main/snapshots" target="_blank" rel="noopener">過去の時点のデータ</a><div class="n">第2.2版と、毎月の控え。</div></li></ul></section>
 <section><h2>観測の方法</h2><div class="chips"><a href="method.html">判定と分類の基準</a></div></section>`,{nav:'reports'});
 page('method',`判定と分類の基準｜${S}`,'リンクの確認状況、法情報の公開状況、変更の分類について、このサイトが使う判定の基準。',crumb([['reports.html','観測記録']])+`<article class="md">${md(read('methodology/判定と分類の基準.md'))}</article>`,{nav:'reports'});
 // このサイトについて
@@ -115,21 +115,23 @@ for(const f of fs.readdirSync(ROOT))if(f.endsWith('.html')&&!keep.has(f))fs.rmSy
 const HM=JSON.stringify(Object.fromEntries([...K.map(k=>[k,k]),['cross','topics'],['states','us-states'],['search','search'],['about','about'],...G.fields.map((f,i)=>['field-'+(i+1),'field-'+FS[f]]),...G.regions.map((r,i)=>['region-'+(i+1),'region-'+RS[r]]),...Object.entries(TS).map(([k,v])=>['sec-'+k,v[0]])]));
 // 検索サイトの確認用タグ。サイトの名前（構造化データ）は、住所の直下に置いたときだけ効くので、そのときだけ出す
 const TAGS=[...G.google.map(x=>`<meta name="google-site-verification" content="${x}">\n`),...G.bing.map(x=>`<meta name="msvalidate.01" content="${x}">\n`),new URL(BASE).pathname==='/'?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebSite',name:S,alternateName:[`${S} 公式リンク集`,new URL(BASE).host],url:BASE})}</script>\n`:''].join('');
+// アクセス解析。測定IDは data/site.json の analytics。空なら入れない
+const MS=G.analytics?`<script src="measure.js" data-id="${G.analytics}" data-host="${new URL(BASE).host}"></script>\n`:'';
 const ISS=`${REPO}/issues/new?template=report.yml`;
 for(const[f,ti,de,body,nav,js]of pages){fs.writeFileSync(p(f+'.html'),`<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(ti)}</title>
-<meta name="description" content="${e(de)}">
+${MS}<meta name="description" content="${e(de)}">
 <link rel="canonical" href="${url(f)}">
 ${f==='index'?TAGS:''}<meta property="og:title" content="${e(ti)}"><meta property="og:description" content="${e(de)}"><meta property="og:url" content="${url(f)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${S}"><meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap">
 <link rel="stylesheet" href="style.css">${f==='index'?'<link rel="stylesheet" href="globe/globe.css">':''}
 </head><body data-repo="${REPO}"><a class="skip" href="#m">本文へ</a>
 <header><div class="w"><a class="name" href="./">世界の法律<small>各国の法令・判例・官報の公式リンク集</small></a><nav id="nav" aria-label="サイト全体">${NAV.map(([k,u,n])=>`<a href="${u}"${k===nav?' aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header>
-<div class="trial"><div class="w">第${G.version}版。リンクの選定と照合、訳語、説明はAIによる。専門家の監修はない。内容はリンク先の原典で確かめてほしい。</div></div>
+<div class="trial"><div class="w">第${G.version}版。リンクの選定と照合、訳語、説明はAIによるもので、専門家の監修は受けていません。内容はリンク先の原典でお確かめください。</div></div>
 <main class="w" id="m">${body}</main>
-<footer><div class="w"><p>法令名と機関名の日本語は仮訳。法的助言ではない。ページが開けることは、その法令が現行であることを意味しない。更新日 ${jd(DATE)}。</p><p><a href="${ISS}&amp;page=${encodeURIComponent(url(f))}" target="_blank" rel="noopener">このページの誤りを知らせる（GitHub）</a>　<a href="about.html#contact">投稿の前に</a></p></div></footer>
+<footer><div class="w"><p>法令名と機関名の日本語は仮訳です。法的助言ではありません。ページが開けることは、その法令が現行であることを意味しません。更新日 ${jd(DATE)}。</p><p><a href="${ISS}&amp;page=${encodeURIComponent(url(f))}" target="_blank" rel="noopener">このページの誤りを知らせる（GitHub）</a>　<a href="about.html#contact">投稿の前に</a>　<a href="about.html#analytics">アクセス解析について</a></p></div></footer>
 ${js.map(x=>`<script src="${x}"></script>`).join('')}${f==='index'?`<script type="module">const g=document.getElementById('g'),old=g.innerHTML;new IntersectionObserver(async(e,o)=>{if(!e.some(x=>x.isIntersecting))return;o.disconnect();try{const{mount}=await import('./globe/globe-ui.js');await mount(g,{data:'jurisdictions.json',map:'globe/',site:'',find:false,regions:${JSON.stringify(region.map(([n],i)=>[n,'#r-'+(i+1)]))},more:[['五十音順の一覧','#kana'],['アメリカの州','us-states.html']]})}catch(x){console.error(x);g.innerHTML='<p>地球儀を表示できなかった。</p>'+old}},{rootMargin:'200px'}).observe(g)</script><script>{const M=${HM},f=()=>{const p=M[location.hash.slice(1)];if(p)location.replace(p+'.html')};addEventListener('hashchange',f);f()}</script>`:''}</body></html>
 `)}
 // ほかの機能が読むデータ

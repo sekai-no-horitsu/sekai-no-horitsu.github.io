@@ -16,6 +16,6 @@
 - `世界の法律（最新版）リンク一覧.csv`：全リンクの一覧
 - 直下のHTML：`tools/build.mjs` が `data/` から作るページ
 
-リンクの選定と照合、訳語、説明はAIによる。専門家の監修はない。法的助言ではない。件数と確認状況の内訳は、サイトの「このサイトについて」にある。
+リンクの選定と照合、訳語、説明はAIによる。専門家の監修は受けていません。法的助言ではありません。件数と確認状況の内訳は、サイトの「このサイトについて」にある。
 
-誤りは[Issues](https://github.com/sekai-no-horitsu/sekai-no-horitsu.github.io/issues)で知らせてほしい。投稿は公開される。
+誤りは[Issues](https://github.com/sekai-no-horitsu/sekai-no-horitsu.github.io/issues)でお知らせください。投稿は公開されます。
