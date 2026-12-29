@@ -1,7 +1,7 @@
 // data/ から公開用のページ一式を作り、リポジトリの直下に書き出す。 使い方: node tools/build.mjs
 // 手で直してよい見た目の部品は style.css、app.js、search.js、openness.js、compare.js、norm.js。HTMLは毎回作り直すので直接直さない。
 import fs from 'node:fs';import{load,live,site,events,nature,read,p,ROOT,OPEN,today}from'./lib.mjs';import{md}from'./md.mjs';
-const D=load(),G=site(),J=D.J,K=Object.keys(J),L=live(D),V=events(),BASE='https://okada-law.github.io/sekai-no-horitsu/',S='世界の法律',REPO='https://github.com/okada-law/sekai-no-horitsu';
+const D=load(),G=site(),J=D.J,K=Object.keys(J),L=live(D),V=events(),BASE=G.base,S='世界の法律',REPO=G.repo;
 const DATE=[...V.map(v=>v.date),G.date].sort().at(-1),jd=d=>d?d.split('-').map(Number).reduce((a,x,i)=>a+x+'年月日'[i],''):'';
 const FS={'憲法':'constitution','民法・家族・相続':'civil','契約・債務':'contract','商法・会社':'company','民事訴訟':'civil-procedure','執行・倒産':'insolvency','国際私法':'conflict-of-laws','刑法':'criminal','刑事訴訟':'criminal-procedure','行政法・行政訴訟':'administrative','裁判所・法曹':'courts-lawyers','労働':'labor','消費者':'consumer','競争':'competition','個人データ':'personal-data','知的財産':'intellectual-property','外国人法':'aliens'};
 const RS={'東アジア':'east-asia','東南アジア':'southeast-asia','南アジア':'south-asia','中央アジア・コーカサス':'central-asia-caucasus','西アジア':'west-asia','北アフリカ':'north-africa','西アフリカ':'west-africa','中部アフリカ':'central-africa','東アフリカ':'east-africa','南部アフリカ':'southern-africa','北・西ヨーロッパ':'north-west-europe','南ヨーロッパ':'south-europe','中・東ヨーロッパ':'central-east-europe','北アメリカ':'north-america','中央アメリカ・カリブ':'central-america-caribbean','南アメリカ':'south-america','オセアニア':'oceania'};
@@ -107,12 +107,14 @@ page('reports',`観測記録『世界の法情報』｜${S}`,'世界の法情報
 page('method',`判定と分類の基準｜${S}`,'リンクの確認状況、法情報の公開状況、変更の分類について、このサイトが使う判定の基準。',crumb([['reports.html','観測記録']])+`<article class="md">${md(read('methodology/判定と分類の基準.md'))}</article>`,{nav:'reports'});
 // このサイトについて
 const uS=[...new Map(L.map(l=>[l.src,l])).values()],ng=uS.filter(l=>l.status==='要手動確認'),ngj=Map.groupBy(L.filter(l=>l.status==='要手動確認'),l=>l.j);
-page('about',`このサイトについて｜${S}`,'掲載の基準、リンクの確認方法、専門家の確認状況、更新履歴。',read('tools/about.html').replace('{{内訳}}',Object.keys(STS).map(s=>`<tr><td><b>${s}</b></td><td>${nf(uS.filter(l=>l.status===s).length)}</td></tr>`).join('')).replace('{{要手動}}',[...region.flatMap(([,ks])=>ks.flatMap(nest)),...st].filter(k=>ngj.has(k)).map(k=>`<a href="${h(k)}">${e(J[k].ja)}（${uniq(ngj.get(k))}）</a>`).join('')).replaceAll('{{件数}}',nf(total)).replaceAll('{{国}}',root.length),{nav:'about'});
+page('about',`このサイトについて｜${S}`,'掲載の基準、リンクの確認方法、専門家の確認状況、更新履歴。',read('tools/about.html').replaceAll('{{REPO}}',REPO).replace('{{内訳}}',Object.keys(STS).map(s=>`<tr><td><b>${s}</b></td><td>${nf(uS.filter(l=>l.status===s).length)}</td></tr>`).join('')).replace('{{要手動}}',[...region.flatMap(([,ks])=>ks.flatMap(nest)),...st].filter(k=>ngj.has(k)).map(k=>`<a href="${h(k)}">${e(J[k].ja)}（${uniq(ngj.get(k))}）</a>`).join('')).replaceAll('{{件数}}',nf(total)).replaceAll('{{国}}',root.length),{nav:'about'});
 // 書き出し
 const NAV=[['index','./','国と地域'],['topics','topics.html','分野'],['openness','openness.html','公開状況'],['search','search.html','検索'],['reports','reports.html','観測記録'],['about','about.html','このサイトについて']];
 const url=f=>f==='index'?BASE:BASE+f+'.html',keep=new Set(pages.map(x=>x[0]+'.html'));
 for(const f of fs.readdirSync(ROOT))if(f.endsWith('.html')&&!keep.has(f))fs.rmSync(p(f));
 const HM=JSON.stringify(Object.fromEntries([...K.map(k=>[k,k]),['cross','topics'],['states','us-states'],['search','search'],['about','about'],...G.fields.map((f,i)=>['field-'+(i+1),'field-'+FS[f]]),...G.regions.map((r,i)=>['region-'+(i+1),'region-'+RS[r]]),...Object.entries(TS).map(([k,v])=>['sec-'+k,v[0]])]));
+// 検索サイトの確認用タグ。サイトの名前（構造化データ）は、住所の直下に置いたときだけ効くので、そのときだけ出す
+const TAGS=[...G.google.map(x=>`<meta name="google-site-verification" content="${x}">\n`),...G.bing.map(x=>`<meta name="msvalidate.01" content="${x}">\n`),new URL(BASE).pathname==='/'?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebSite',name:S,alternateName:[`${S} 公式リンク集`,new URL(BASE).host],url:BASE})}</script>\n`:''].join('');
 const ISS=`${REPO}/issues/new?template=report.yml`;
 for(const[f,ti,de,body,nav,js]of pages){fs.writeFileSync(p(f+'.html'),`<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
@@ -120,10 +122,10 @@ for(const[f,ti,de,body,nav,js]of pages){fs.writeFileSync(p(f+'.html'),`<!DOCTYPE
 <title>${e(ti)}</title>
 <meta name="description" content="${e(de)}">
 <link rel="canonical" href="${url(f)}">
-${f==='index'?'<meta name="google-site-verification" content="FQY1LiQk3loY9rmecraOCPlqG025dPM8PkjrrfFOlTI">\n<meta name="msvalidate.01" content="86A1B258C1E88ED0B9D4003980CF8854">\n':''}<meta property="og:title" content="${e(ti)}"><meta property="og:description" content="${e(de)}"><meta property="og:url" content="${url(f)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${S}"><meta property="og:locale" content="ja_JP">
+${f==='index'?TAGS:''}<meta property="og:title" content="${e(ti)}"><meta property="og:description" content="${e(de)}"><meta property="og:url" content="${url(f)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${S}"><meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap">
 <link rel="stylesheet" href="style.css">${f==='index'?'<link rel="stylesheet" href="globe/globe.css">':''}
-</head><body><a class="skip" href="#m">本文へ</a>
+</head><body data-repo="${REPO}"><a class="skip" href="#m">本文へ</a>
 <header><div class="w"><a class="name" href="./">世界の法律<small>各国の法令・判例・官報の公式リンク集</small></a><nav id="nav" aria-label="サイト全体">${NAV.map(([k,u,n])=>`<a href="${u}"${k===nav?' aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header>
 <div class="trial"><div class="w">第${G.version}版。リンクの選定と照合、訳語、説明はAIによる。専門家の監修はない。内容はリンク先の原典で確かめてほしい。</div></div>
 <main class="w" id="m">${body}</main>

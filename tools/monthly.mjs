@@ -43,7 +43,7 @@ ${C?`${dd(C.date)}に全情報源へ接続した。取得できたもの${n(sum(
 
 ## 3 主な変化
 
-${W.length?W.slice(0,5).map(v=>`- ${v.class}：${nm(v)}。${v.reason}（[根拠](${v.evidence})、記録 ${v.ev}）`).join('\n')+(W.length>5?`\n\nほかに${W.length-5}件ある。すべての変化は[変更の記録](https://github.com/okada-law/sekai-no-horitsu/tree/main/history/events)にある。`:''):'確認したものはない。'}
+${W.length?W.slice(0,5).map(v=>`- ${v.class}：${nm(v)}。${v.reason}（[根拠](${v.evidence})、記録 ${v.ev}）`).join('\n')+(W.length>5?`\n\nほかに${W.length-5}件ある。すべての変化は[変更の記録](${G.repo}/tree/main/history/events)にある。`:''):'確認したものはない。'}
 
 ## 4 確認できなかったもの
 

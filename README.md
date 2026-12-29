@@ -2,7 +2,7 @@
 
 法令、判例、官報などの公式サイトへのリンクを、国と地域ごとに同じ型で並べた日本語の案内。あわせて、世界の法情報の公開状況とその変化を記録する。
 
-サイト：https://okada-law.github.io/sekai-no-horitsu/
+サイト：https://sekai-no-horitsu.github.io/
 
 - `data/`：今のデータ（情報源、掲載、法域、公開状況）
 - `history/`：変更記録
@@ -18,4 +18,4 @@
 
 リンクの選定と照合、訳語、説明はAIによる。専門家の監修はないが、トルコとドイツのページは専門家が一読した。法的助言ではない。件数と確認状況の内訳は、サイトの「このサイトについて」にある。
 
-誤りは[Issues](https://github.com/okada-law/sekai-no-horitsu/issues)で知らせてほしい。投稿は公開される。
+誤りは[Issues](https://github.com/sekai-no-horitsu/sekai-no-horitsu.github.io/issues)で知らせてほしい。投稿は公開される。
