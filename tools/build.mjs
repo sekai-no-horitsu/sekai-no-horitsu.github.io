@@ -68,7 +68,7 @@ for(const k of K.filter(k=>!J[k].lite)){const j=J[k],a=by(k),t=a.filter(l=>l.top
  if(j.warn.length)add('sec-warn','注意点',`<ul class="warn">${j.warn.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`);
  page(k,`${j.ja}の法令・判例・官報の調べ方｜${S}`,`${j.ja}の法令、判例、官報、裁判所などの公式サイトへのリンク${uniq(a)}件を、日本語で案内する。${(j.intro.match(/[^。]*。/)||[''])[0]}`,
  `${crumb([['./','国と地域'],...(j.region?[[regH(j.region),j.region]]:[]),...(j.p?[[h(j.p),J[j.p].ja]]:[])])}<h1>${e(j.ja)}</h1><p class="lead">${e(j.intro)}</p>${j.src.length?`<p class="cap">根拠：${j.src.map(([n,u])=>`<a href="${e(u)}" target="_blank" rel="noopener">${e(n)}</a>`).join('、')}</p>`:''}
-<dl class="facts"><div><dt>原語名</dt><dd>${e(j.o)}</dd></div><div><dt>法体系</dt><dd>${e(j.sys)}</dd></div><div><dt>言語</dt><dd>${e(j.lang)}</dd></div><div><dt>収録</dt><dd>${uniq(a)}件</dd></div>${facts(k,a)}<div><dt>専門家の確認</dt><dd>${j.expert||'なし'}</dd></div></dl>
+<dl class="facts"><div><dt>原語名</dt><dd>${e(j.o)}</dd></div><div><dt>法体系</dt><dd>${e(j.sys)}</dd></div><div><dt>言語</dt><dd>${e(j.lang)}</dd></div><div><dt>収録</dt><dd>${uniq(a)}件</dd></div>${facts(k,a)}</dl>
 <div class="wt"><nav class="toc" aria-label="ページ内の目次"><a href="#m">先頭</a>${toc.map(([i,n])=>`<a href="#${i}">${e(n)}</a>`).join('')}</nav><div class="bd">${keyline}${S1.join('\n')}</div></div>`,{nav:'index',js:['app.js']})}
 // 横断
 const cross=(title,pick,{en,cur,k2}={})=>{const B=Map.groupBy(L.filter(pick),l=>l.j),any=k=>nest(k).some(x=>B.has(x)),us=st.filter(k=>B.has(k)),n=root.filter(any).length,all=[...B.values()].flat(),role=all.some(l=>l.role==='基本');
@@ -107,7 +107,7 @@ page('reports',`観測記録『世界の法情報』｜${S}`,'世界の法情報
 page('method',`判定と分類の基準｜${S}`,'リンクの確認状況、法情報の公開状況、変更の分類について、このサイトが使う判定の基準。',crumb([['reports.html','観測記録']])+`<article class="md">${md(read('methodology/判定と分類の基準.md'))}</article>`,{nav:'reports'});
 // このサイトについて
 const uS=[...new Map(L.map(l=>[l.src,l])).values()],ng=uS.filter(l=>l.status==='要手動確認'),ngj=Map.groupBy(L.filter(l=>l.status==='要手動確認'),l=>l.j);
-page('about',`このサイトについて｜${S}`,'掲載の基準、リンクの確認方法、専門家の確認状況、更新履歴。',read('tools/about.html').replaceAll('{{REPO}}',REPO).replace('{{内訳}}',Object.keys(STS).map(s=>`<tr><td><b>${s}</b></td><td>${nf(uS.filter(l=>l.status===s).length)}</td></tr>`).join('')).replace('{{要手動}}',[...region.flatMap(([,ks])=>ks.flatMap(nest)),...st].filter(k=>ngj.has(k)).map(k=>`<a href="${h(k)}">${e(J[k].ja)}（${uniq(ngj.get(k))}）</a>`).join('')).replaceAll('{{件数}}',nf(total)).replaceAll('{{国}}',root.length),{nav:'about'});
+page('about',`このサイトについて｜${S}`,'掲載の基準、リンクの確認方法、確認状況の意味、更新履歴。',read('tools/about.html').replaceAll('{{REPO}}',REPO).replace('{{内訳}}',Object.keys(STS).map(s=>`<tr><td><b>${s}</b></td><td>${nf(uS.filter(l=>l.status===s).length)}</td></tr>`).join('')).replace('{{要手動}}',[...region.flatMap(([,ks])=>ks.flatMap(nest)),...st].filter(k=>ngj.has(k)).map(k=>`<a href="${h(k)}">${e(J[k].ja)}（${uniq(ngj.get(k))}）</a>`).join('')).replaceAll('{{件数}}',nf(total)).replaceAll('{{国}}',root.length),{nav:'about'});
 // 書き出し
 const NAV=[['index','./','国と地域'],['topics','topics.html','分野'],['openness','openness.html','公開状況'],['search','search.html','検索'],['reports','reports.html','観測記録'],['about','about.html','このサイトについて']];
 const url=f=>f==='index'?BASE:BASE+f+'.html',keep=new Set(pages.map(x=>x[0]+'.html'));
