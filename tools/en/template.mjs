@@ -1,5 +1,6 @@
 // build.mjs などの中の日本語の文を英語に置き換える表。上から順に当てる。見つからない文があれば止まるので、日本語版の文を変えたらここも直す。
 export const BUILD=[
+ ["if(!(s==='ref'||","if(!(s==='ref'||s==='term'||"],
  ["VS[OP[k][i].v]).join('、')","VS[OP[k][i].v]).join(', ')"],
 ["jd=d=>d?d.split('-').map(Number).reduce((a,x,i)=>a+x+'年月日'[i],''):''","jd=d=>{if(!d)return'';const[y,m,q]=d.split('-').map(Number);return ['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]+' '+q+', '+y}"],
 ["S='世界の法律'","S='Laws of the World'"],["${jd(m+'-01').replace(/1日$/,'')}の報告。","${jd(m+'-01').replace(' 1,','')}."],
@@ -99,5 +100,5 @@ export const LIB=[["/公的機関$/","/public body$/"]];
 import{REGION,FIELD,COL,STATE}from'./words.mjs';
 export const ENUM={...REGION,...FIELD,...COL,...STATE,'接続確認済み':'Verified','題名照合済み':'Title matched','題名照合':'Title matched','基本':'Core','関連':'Related','規則':'Rules','参考':'Reference','無料':'Free','一部有料':'Partly paid','有料':'Paid','未確認':'Unconfirmed',
 '公式':'Official','非公式':'Unofficial','国際機関':'International organization','大学':'University','公立大学':'Public university','民間運営':'Privately run','参考資料':'Reference material','韓国の公的機関':'South Korean public body','日本の公的機関':'Japanese public body','米国の公的機関':'U.S. public body','他国の公的機関':'Foreign public body','その国・地域の公的機関':'Public body of the country or territory','非公式（大学、民間など）':'Unofficial (universities, private bodies and others)',
-'法令を調べる':'Legislation','主要な法令（分野別）':'Major laws by subject','判例を調べる':'Case law','立法資料と官報':'Legislative materials & gazette','裁判所と司法機関':'Courts & legal institutions','統計と制度の概説':'Statistics & overviews','英語で読む':'Available in English','用語を調べる':'Terminology','国際・超国家の資料':'International sources','参考資料（法令ではないもの）':'Reference (not legislation)',
+'法令を調べる':'Legislation','主要な法令（分野別）':'Major laws by subject','判例を調べる':'Case law','立法資料と官報':'Legislative materials & gazette','裁判所と司法機関':'Courts & legal institutions','統計と制度の概説':'Statistics & overviews','英語で読む':'Available in English','用語を調べる':'Glossaries','国際・超国家の資料':'International sources','参考資料（法令ではないもの）':'Reference (not legislation)',
 '北東部':'Northeast','中西部':'Midwest','南部':'South','西部':'West'};

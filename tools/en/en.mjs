@@ -16,6 +16,7 @@ const note=(j,s)=>!s?s:T[j]?.note[s]??TEXT[s]??TEXT[s.replace(/。$/,'')]??split
 const cutL=s=>{const r=[];let d=0,c='';for(const x of s){if(x==='（')d++;if(x==='）')d--;if(/[、・]/.test(x)&&!d){r.push(c);c=''}else c+=x}return[...r,c]};
 const lang=s=>{if(!s)return s;if(LANG[s])return LANG[s];const h=s.endsWith('ほか')?' and others':'',a=cutL(s.replace(/ほか$/,'')).map(x=>LANG[x]);return a.every(Boolean)?a.join(', ')+h:no('言語',s)};
 const en=x=>ENUM[x]??(JP.test(x)?no('分類',x):x);
+// 訳語の表は英語版には出さない（英語を公用語とする国では英語を英語に訳すことになり、ほかの国でも正式名称と食い違いやすい）。公的な用語集へのリンクだけを残す
 // 組み立て用の写し
 const TMP=fs.mkdtempSync('/tmp/en-');for(const d of['tools','data','reports','methodology','history/events','stats'])fs.mkdirSync(`${TMP}/${d}`,{recursive:true});
 const put=(f,s)=>fs.writeFileSync(`${TMP}/${f}`,s),jl=a=>a.map(x=>JSON.stringify(x)+'\n').join('');
@@ -25,7 +26,7 @@ const L=live(D),by=new Map(D.E.map(x=>[x.id,x])),ORIG={en0:L.filter(l=>/英訳|�
 const NM=Object.fromEntries(Object.values(J).map(j=>[j.ja,j.en])),V=events(),evT=new Map(V.map(v=>[v.ev,v.target]));
 const name=s=>NM[s]??no('国名',s),recTitle=(c,s)=>{const t=evT.get(c),l=by.get(t)||D.E.find(x=>x.src===t&&x.ja===s)||D.E.find(x=>x.ja===s);return title(l?.j,s,l)};
 const enE=D.E.map(l=>({...l,ja:title(l.j,l.ja,l),orig:l.orig||(l.j==='jp'?l.ja:''),note:note(l.j,l.note),field:l.field&&en(l.field),role:l.role&&en(l.role),off:en(l.off),fee:en(l.fee),lang:lang(l.lang)}));
-const enJ=Object.fromEntries(Object.entries(J).sort((a,b)=>a[1].en.localeCompare(b[1].en,'en')).map(([k,j])=>[k,{...j,ja:j.en,yomi:j.en,alias:[...j.alias,j.ja],region:j.region&&en(j.region),sys:pick({...R.sys,...W},j.sys,'法体系'),lang:lang(j.lang),intro:pick(R.intro,j.intro,'紹介'),src:j.src?.map(([n,u])=>[pick({...R.src,...W},n,'根拠'),u]),warn:j.warn?.map(x=>pick(R.warn,x,'注意点')),words:j.words?.map(([a,b])=>k==='jp'?[b,a]:[pick({...R.word,...W},a,'用語'),b])}]));
+const enJ=Object.fromEntries(Object.entries(J).sort((a,b)=>a[1].en.localeCompare(b[1].en,'en')).map(([k,j])=>[k,{...j,ja:j.en,yomi:j.en,alias:[...j.alias,j.ja],region:j.region&&en(j.region),sys:pick({...R.sys,...W},j.sys,'法体系'),lang:lang(j.lang),intro:pick(R.intro,j.intro,'紹介'),src:j.src?.map(([n,u])=>[pick({...R.src,...W},n,'根拠'),u]),warn:j.warn?.map(x=>pick(R.warn,x,'注意点')),words:[]}]));
 put('data/sources.jsonl',jl(D.S.map(x=>({...x,status:en(x.status)}))));put('data/entries.jsonl',jl(enE));put('data/openness.jsonl',jl(D.O.map(o=>({...o,item:en(o.item),note:note(o.j,o.note)}))));put('data/jurisdictions.json',JSON.stringify(enJ));
 const map=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,en(v)]));
 put('data/site.json',JSON.stringify({...G,base:G.base+'en/',google:[],bing:[],analytics:SAMPLE?'':G.analytics,sections:map(G.sections),fields:G.fields.map(en),cols:G.cols.map(en),regions:G.regions.map(en),state_regions:G.state_regions.map(en),states:G.states.map(s=>({...s,ja:J[s.j].en,note:pick(R.state_note,s.note,'州の注'),c:s.c.map(([t,i])=>[pick(R.state_cell,t,'州の欄'),i])}))}));
