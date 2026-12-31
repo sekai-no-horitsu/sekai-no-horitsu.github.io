@@ -1,5 +1,5 @@
 {
- "version": "3.06",
+ "version": "3.07",
  "date": "2026-12-25",
  "base": "https://sekai-no-horitsu.github.io/",
  "repo": "https://github.com/sekai-no-horitsu/sekai-no-horitsu.github.io",
@@ -14,7 +14,7 @@
   "org": "裁判所と司法機関",
   "stat": "統計と制度の概説",
   "eng": "英語で読む",
-  "term": "用語を調べる",
+  "term": "用語集",
   "intl": "国際・超国家の資料",
   "ref": "参考資料（法令ではないもの）"
  },

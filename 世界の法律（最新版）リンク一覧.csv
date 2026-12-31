@@ -154,7 +154,7 @@ E06272,S05888,台湾,東アジア,裁判所と司法機関,,,智慧財産局,經
 E06273,S05889,台湾,東アジア,裁判所と司法機関,,,中央選挙委員会,中央選舉委員會,https://web.cec.gov.tw/central,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06274,S05890,台湾,東アジア,裁判所と司法機関,,,法律扶助基金会,財團法人法律扶助基金會,https://www.laf.org.tw/,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06275,S05891,台湾,東アジア,統計と制度の概説,,,法務統計,,https://www.rjsd.moj.gov.tw/,,公式,無料,中国語（繁体字）,要手動確認,2026-12-25,,2026-12-25
-E06276,S05892,台湾,東アジア,用語を調べる,,,司法院 バイリンガル語彙,雙語詞彙,https://terms.judicial.gov.tw/,,公式,無料,中国語（繁体字）・英語,要手動確認,2026-12-25,,2026-12-25
+E06276,S05892,台湾,東アジア,用語集,,,司法院 バイリンガル語彙,雙語詞彙,https://terms.judicial.gov.tw/,,公式,無料,中国語（繁体字）・英語,要手動確認,2026-12-25,,2026-12-25
 E00073,S00071,中国,東アジア,法令を調べる,,,国家法律法規データベース,国家法律法规数据库,https://flk.npc.gov.cn/,全国人民代表大会常務委員会。自動での閲覧を制限。,公式,無料,中国語（簡体字）,要手動確認,2026-12-24,,2026-12-25
 E00074,S00072,中国,東アジア,法令を調べる,,,最高人民法院公報 法律・法規,最高人民法院公报 法律法规,http://gongbao.court.gov.cn/ArticleList.html?serial_no=flxd,公報に載った法律の本文。改正の反映は個別に確かめる。,公式,無料,中国語（簡体字）,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00075,S00073,中国,東アジア,主要な法令（分野別）,憲法,基本,憲法（2018年改正まで）,中华人民共和国宪法,https://www.gov.cn/guoqing/2018-03/22/content_5276318.htm,,公式,無料,中国語（簡体字）,接続確認済み,2026-12-24,2026-12-24,2026-12-25
@@ -250,7 +250,7 @@ E00125,S00121,日本,東アジア,裁判所と司法機関,,,法務省,,https://
 E00126,S00122,日本,東アジア,裁判所と司法機関,,,日本弁護士連合会,,https://www.nichibenren.or.jp/,,公式,無料,日本語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00127,S00123,日本,東アジア,統計と制度の概説,,,司法統計年報,,https://www.courts.go.jp/toukei_siryou/shihotokei_nenpo/index.html,,公式,無料,日本語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00128,S00124,日本,東アジア,英語で読む,,,日本法令外国語訳データベース,Japanese Law Translation,https://www.japaneselawtranslation.go.jp/,法務省。参考訳で、法的効力はない。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00129,S00125,日本,東アジア,用語を調べる,,,法令用語日英標準対訳辞書,,https://www.japaneselawtranslation.go.jp/ja/dicts,法令翻訳のための対訳辞書。,公式,無料,日本語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00129,S00125,日本,東アジア,用語集,,,法令用語日英標準対訳辞書,,https://www.japaneselawtranslation.go.jp/ja/dicts,法令翻訳のための対訳辞書。,公式,無料,日本語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E06308,S05924,日本,東アジア,主要な法令（分野別）,裁判所・法曹,関連,最高裁判所裁判官国民審査法,,https://laws.e-gov.go.jp/law/322AC1000000136,,公式,無料,日本語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06309,S05925,日本,東アジア,主要な法令（分野別）,裁判所・法曹,関連,下級裁判所の設立及び管轄区域に関する法律,,https://laws.e-gov.go.jp/law/322AC0000000063,,公式,無料,日本語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06310,S05926,日本,東アジア,主要な法令（分野別）,裁判所・法曹,関連,裁判官分限法,,https://laws.e-gov.go.jp/law/322AC0000000127,,公式,無料,日本語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -1474,9 +1474,9 @@ E00336,S00326,トルコ,西アジア,国際・超国家の資料,,,判決執行�
 E00337,S00327,トルコ,西アジア,英語で読む,,,憲法（PDF、大国民議会による公式英訳、2019年5月刊）,,https://www.anayasa.gov.tr/media/7258/anayasa_eng.pdf,2017年の憲法改正まで反映。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00338,S00328,トルコ,西アジア,英語で読む,,,憲法裁判所 基本法令集（PDF、2022年）,,https://anayasa.gov.tr/media/7963/basic_legal_texts.pdf,憲法、憲法裁判所法、同裁判所規則の英訳。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00339,S00329,トルコ,西アジア,英語で読む,,,刑法典（PDF、非公式英訳）,,https://learningpartnership.org/sites/default/files/resources/pdfs/Turkey%20Criminal%20Code%202004%20English.pdf,最新の改正は反映されていない。現行条文は上記のトルコ語版で確認を要する。,非公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00340,S00330,トルコ,西アジア,用語を調べる,,,司法機関の名称（PDF、トルコ語・英語・フランス語・スペイン語・ドイツ語・ロシア語）,,https://www.mfa.gov.tr/data/Terminoloji/turkiye-cumhuriyeti-yargi-kurumlari-(turkce-ingilizce-fransizca-ispanyolca-almanca-rusca)-2026.pdf,,公式,無料,トルコ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00341,S00331,トルコ,西アジア,用語を調べる,,,一般法律用語（PDF、トルコ語・英語）,,https://www.mfa.gov.tr/data/Terminoloji/hukuk-terminoloji-110615.pdf,,公式,無料,トルコ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00342,S00332,トルコ,西アジア,用語を調べる,,,用語集の一覧（刑法、国際法、海洋法、著作権など）,,https://www.mfa.gov.tr/dis-iliskiler-terminolojisi.tr.mfa,,公式,無料,トルコ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00340,S00330,トルコ,西アジア,用語集,,,司法機関の名称（PDF、トルコ語・英語・フランス語・スペイン語・ドイツ語・ロシア語）,,https://www.mfa.gov.tr/data/Terminoloji/turkiye-cumhuriyeti-yargi-kurumlari-(turkce-ingilizce-fransizca-ispanyolca-almanca-rusca)-2026.pdf,,公式,無料,トルコ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00341,S00331,トルコ,西アジア,用語集,,,一般法律用語（PDF、トルコ語・英語）,,https://www.mfa.gov.tr/data/Terminoloji/hukuk-terminoloji-110615.pdf,,公式,無料,トルコ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00342,S00332,トルコ,西アジア,用語集,,,用語集の一覧（刑法、国際法、海洋法、著作権など）,,https://www.mfa.gov.tr/dis-iliskiler-terminolojisi.tr.mfa,,公式,無料,トルコ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E02089,S01993,バーレーン,西アジア,法令を調べる,,,法制・法律意見委員会 法令検索,هيئة التشريع والرأي القانوني,https://www.lloc.gov.bh/,,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02090,S01994,バーレーン,西アジア,法令を調べる,,,電子図書館（法令集）,المكتبة الإلكترونية,https://lloc.gov.bh/ElectronicLibrary,,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02091,S01995,バーレーン,西アジア,主要な法令（分野別）,憲法,基本,憲法,دستور مملكة البحرين,https://legalaffairs.gov.bh/Legislation/id/Constitution,,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
@@ -1529,7 +1529,7 @@ E02136,S02038,ヨルダン,西アジア,主要な法令（分野別）,契約・
 E02138,S02039,ヨルダン,西アジア,判例を調べる,,,憲法裁判所 雑誌（2025年12月号）,مجلة المحكمة الدستورية,https://cco.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%85%D8%AC%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9_%D9%84%D9%84%D9%85%D9%88%D9%82%D8%B9_2025-5.pdf,,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02139,S02040,ヨルダン,西アジア,判例を調べる,,,法律解釈特別委員会の決定,قرارات الديوان الخاص بتفسير القانون,http://jc.jo/AR/ListDetails/%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D8%A7%D8%B5_%D8%A8%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86_/2199/6,,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
 E02140,S02041,ヨルダン,西アジア,裁判所と司法機関,,,司法評議会,المجلس القضائي الأردني,https://www.jc.jo/,自動では開けない。,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
-E02141,S02042,ヨルダン,西アジア,用語を調べる,,,法律用語集（司法省）,مصطلحات قانونية,https://www.moj.gov.jo/AR/Pages/%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA_%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9,,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
+E02141,S02042,ヨルダン,西アジア,用語集,,,法律用語集（司法省）,مصطلحات قانونية,https://www.moj.gov.jo/AR/Pages/%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA_%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9,,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
 E02142,S02043,ヨルダン,西アジア,主要な法令（分野別）,商法・会社,基本,会社法（1997年22号）,قانون الشركات رقم (22) لسنة 1997 وتعديلاته,https://www.ccd.gov.jo/AR/Pages/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA_%D8%B1%D9%82%D9%85_22_%D9%84%D8%B3%D9%86%D8%A9_1997_%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87,会社監督局。,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
 E02143,S02044,ヨルダン,西アジア,主要な法令（分野別）,執行・倒産,基本,倒産法（2018年21号）,قانون الاعسار رقم (21) لسنة 2018,https://ccd.gov.jo/AR/Pages/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%A7%D8%B9%D8%B3%D8%A7%D8%B1_%D8%B1%D9%82%D9%85_21_%D9%84%D8%B3%D9%86%D8%A9_2018,会社監督局。,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
 E02144,S02045,ヨルダン,西アジア,主要な法令（分野別）,刑法,基本,刑法（1960年16号、2011年改正まで）,قانون العقوبات رقم 16 لعام 1960,https://www.wipo.int/wipolex/ar/legislation/details/15077,WIPOの収録情報。その後の改正は入っていない。,国際機関,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2937,7 +2937,7 @@ E00427,S00407,EU（欧州連合）,北・西ヨーロッパ,判例を調べる,,
 E00434,S00408,EU（欧州連合）,北・西ヨーロッパ,立法資料と官報,,,EU官報,Official Journal,https://eur-lex.europa.eu/oj/direct-access.html,,公式,無料,EUの公用語（24言語）,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00435,S00409,EU（欧州連合）,北・西ヨーロッパ,立法資料と官報,,,立法手続の経過,Legislative Observatory (OEIL),https://oeil.europarl.europa.eu/oeil/en,欧州議会。,公式,無料,EUの公用語（24言語）,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00436,S00410,EU（欧州連合）,北・西ヨーロッパ,裁判所と司法機関,,,欧州司法ポータル,e-Justice Portal,https://e-justice.europa.eu/,加盟国の裁判制度と判例の案内。自動での閲覧を拒否。,公式,無料,EUの公用語（24言語）,要手動確認,2026-12-24,,2026-12-25
-E00437,S00411,EU（欧州連合）,北・西ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,EU諸機関の多言語用語集。,公式,無料,EUの公用語（24言語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00437,S00411,EU（欧州連合）,北・西ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,EU諸機関の多言語用語集。,公式,無料,EUの公用語（24言語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03356,S03069,EU（欧州連合）,北・西ヨーロッパ,主要な法令（分野別）,刑法,基本,EUの財政的利益に対する詐欺の刑事的対処に関する指令,Directive (EU) 2017/1371,https://eur-lex.europa.eu/eli/dir/2017/1371/oj/eng,,公式,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03357,S03070,EU（欧州連合）,北・西ヨーロッパ,主要な法令（分野別）,刑法,基本,児童の性的虐待等への対処に関する指令,Directive 2011/93/EU,https://eur-lex.europa.eu/eli/dir/2011/93/oj/eng,,公式,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03358,S03071,EU（欧州連合）,北・西ヨーロッパ,主要な法令（分野別）,刑事訴訟,参考,欧州検察庁（EPPO）の設置に関する規則,Regulation (EU) 2017/1939,https://eur-lex.europa.eu/eli/reg/2017/1939/oj/eng,,公式,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3174,7 +3174,7 @@ E06737,S06353,イングランド及びウェールズ,北・西ヨーロッパ,�
 E06738,S06354,イングランド及びウェールズ,北・西ヨーロッパ,裁判所と司法機関,,,量刑評議会,Sentencing Council,https://www.sentencingcouncil.org.uk/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06739,S06355,イングランド及びウェールズ,北・西ヨーロッパ,裁判所と司法機関,,,法律扶助庁,Legal Aid Agency,https://www.gov.uk/government/organisations/legal-aid-agency,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06740,S06356,イングランド及びウェールズ,北・西ヨーロッパ,統計と制度の概説,,,家事裁判所統計（四半期）,Family Court Statistics Quarterly,https://www.gov.uk/government/collections/family-court-statistics-quarterly,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06741,S06357,イングランド及びウェールズ,北・西ヨーロッパ,用語を調べる,,,民事訴訟規則の用語集,Civil Procedure Rules Glossary,https://www.justice.gov.uk/courts/procedure-rules/civil/glossary,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06741,S06357,イングランド及びウェールズ,北・西ヨーロッパ,用語集,,,民事訴訟規則の用語集,Civil Procedure Rules Glossary,https://www.justice.gov.uk/courts/procedure-rules/civil/glossary,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00498,S00466,スコットランド,北・西ヨーロッパ,主要な法令（分野別）,憲法,関連,スコットランド法（1998年、権限移譲）,Scotland Act 1998,https://www.legislation.gov.uk/ukpga/1998/46/contents,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00499,S00467,スコットランド,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,基本,相続法（1964年）,Succession (Scotland) Act 1964,https://www.legislation.gov.uk/ukpga/1964/41/contents,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00500,S00468,スコットランド,北・西ヨーロッパ,主要な法令（分野別）,契約・債務,関連,書面要件法（1995年）,Requirements of Writing (Scotland) Act 1995,https://www.legislation.gov.uk/ukpga/1995/7/contents,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
@@ -3426,7 +3426,7 @@ E00549,S00516,スイス,北・西ヨーロッパ,裁判所と司法機関,,,連�
 E00550,S00517,スイス,北・西ヨーロッパ,裁判所と司法機関,,,競争委員会,WEKO,https://www.weko.admin.ch/,,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00551,S00518,スイス,北・西ヨーロッパ,統計と制度の概説,,,犯罪・刑事司法統計,Kriminalität und Strafrecht (BFS),https://statistik.admin.ch/de/themen/kriminalitaet-strafrecht,連邦統計庁。,公式,無料,独・仏・伊,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00552,S00519,スイス,北・西ヨーロッパ,英語で読む,,,連邦法令の英語版（分類別）,"Fedlex, Classified Compilation",https://www.fedlex.admin.ch/en/cc/internal-law/1,英語は公用語ではなく、一部の法令に限る。民法典など、個別ページの言語欄にENがあれば英訳がある。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00553,S00520,スイス,北・西ヨーロッパ,用語を調べる,,,連邦の多言語用語集,TERMDAT,https://www.termdat.bk.admin.ch/,連邦官房。,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00553,S00520,スイス,北・西ヨーロッパ,用語集,,,連邦の多言語用語集,TERMDAT,https://www.termdat.bk.admin.ch/,連邦官房。,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E03628,S03328,スイス,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者情報法,Konsumenteninformationsgesetz (KIG),https://www.fedlex.admin.ch/eli/cc/1992/910_910_910/de,,公式,無料,ドイツ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06742,S06358,スイス,北・西ヨーロッパ,主要な法令（分野別）,憲法,関連,議会法,Parlamentsgesetz (ParlG),https://www.fedlex.admin.ch/eli/cc/2003/510/de,,公式,無料,ドイツ語・フランス語・イタリア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06743,S06359,スイス,北・西ヨーロッパ,主要な法令（分野別）,憲法,関連,官報公布法,Publikationsgesetz (PublG),https://www.fedlex.admin.ch/eli/cc/2004/745/de,,公式,無料,ドイツ語・フランス語・イタリア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3530,7 +3530,7 @@ E06804,S06420,スウェーデン,北・西ヨーロッパ,国際・超国家の�
 E06805,S06421,スウェーデン,北・西ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所判決の執行状況（欧州評議会）,Execution of judgments,https://www.coe.int/en/web/execution/sweden,,公式,無料,スウェーデン語,要手動確認,2026-12-25,,2026-12-25
 E00402,S00388,スウェーデン,北・西ヨーロッパ,国際・超国家の資料,,,EU法令,EUR-Lex,https://eur-lex.europa.eu/homepage.html,,公式,無料,スウェーデン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00428,S00407,スウェーデン,北・西ヨーロッパ,国際・超国家の資料,,,EU司法裁判所,Court of Justice of the European Union,https://curia.europa.eu/,,公式,無料,スウェーデン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00438,S00411,スウェーデン,北・西ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,スウェーデン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00438,S00411,スウェーデン,北・西ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,スウェーデン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03630,S03330,デンマーク,北・西ヨーロッパ,法令を調べる,,,法令情報,Retsinformation,https://www.retsinformation.dk/,国の法令データベース。議会資料とオンブズマンの報告も含む。,公式,無料,デンマーク語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03631,S03331,デンマーク,北・西ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法（1953年）,Danmarks Riges Grundlov,https://www.retsinformation.dk/eli/lta/1953/169,,公式,無料,デンマーク語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03632,S03332,デンマーク,北・西ヨーロッパ,主要な法令（分野別）,商法・会社,基本,会社法,Selskabsloven,https://www.retsinformation.dk/eli/lta/2022/1451,統合布告。,公式,無料,デンマーク語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3603,10 +3603,10 @@ E00637,S00602,ドイツ,北・西ヨーロッパ,英語で読む,,,刑法典の�
 E00638,S00603,ドイツ,北・西ヨーロッパ,英語で読む,,,民事訴訟法の英訳,,https://www.gesetze-im-internet.de/englisch_zpo/,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00639,S00604,ドイツ,北・西ヨーロッパ,英語で読む,,,商法典の英訳,,https://www.gesetze-im-internet.de/englisch_hgb/,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00640,S00605,ドイツ,北・西ヨーロッパ,英語で読む,,,行政裁判所法の英訳,,https://www.gesetze-im-internet.de/englisch_vwgo/,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00641,S00606,ドイツ,北・西ヨーロッパ,用語を調べる,,,外務省の用語資料,Terminologische Veröffentlichungen,https://www.auswaertiges-amt.de/de/service/terminologie/terminologveroeffentlichungen-215414,外務省言語部門の用語集の案内。,公式,無料,ドイツ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00641,S00606,ドイツ,北・西ヨーロッパ,用語集,,,外務省の用語資料,Terminologische Veröffentlichungen,https://www.auswaertiges-amt.de/de/service/terminologie/terminologveroeffentlichungen-215414,外務省言語部門の用語集の案内。,公式,無料,ドイツ語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00403,S00388,ドイツ,北・西ヨーロッパ,国際・超国家の資料,,,EU法令,EUR-Lex,https://eur-lex.europa.eu/homepage.html,EUの条約、規則、指令。加盟国では国内法と併せて見る。,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00429,S00407,ドイツ,北・西ヨーロッパ,国際・超国家の資料,,,EU司法裁判所,CURIA,https://curia.europa.eu/,,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00439,S00411,ドイツ,北・西ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,EU諸機関の多言語用語集。,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00439,S00411,ドイツ,北・西ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,EU諸機関の多言語用語集。,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03650,S03348,ドイツ,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者紛争解決法,Verbraucherstreitbeilegungsgesetz (VSBG),https://www.gesetze-im-internet.de/vsbg/,,公式,無料,ドイツ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03651,S03349,ドイツ,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者権利執行法（集団的救済）,Verbraucherrechtedurchsetzungsgesetz (VDuG),https://www.gesetze-im-internet.de/vdug/,,公式,無料,ドイツ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03652,S03350,ドイツ,北・西ヨーロッパ,主要な法令（分野別）,消費者,関連,差止訴訟法,Unterlassungsklagengesetz (UKlaG),https://www.gesetze-im-internet.de/uklag/,,公式,無料,ドイツ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3716,7 +3716,7 @@ E00674,S00636,フランス,北・西ヨーロッパ,統計と制度の概説,,,�
 E00675,S00637,フランス,北・西ヨーロッパ,英語で読む,,,憲法の英訳,Constitution of 4 October 1958,https://www.conseil-constitutionnel.fr/en/constitution-of-4-october-1958,憲法院の提供。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00404,S00388,フランス,北・西ヨーロッパ,国際・超国家の資料,,,EU法令,EUR-Lex,https://eur-lex.europa.eu/homepage.html,EUの条約、規則、指令。加盟国では国内法と併せて見る。,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00430,S00407,フランス,北・西ヨーロッパ,国際・超国家の資料,,,EU司法裁判所,CURIA,https://curia.europa.eu/,,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00440,S00411,フランス,北・西ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,EU諸機関の多言語用語集。,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00440,S00411,フランス,北・西ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,EU諸機関の多言語用語集。,国際機関,無料,EU公用語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00419,S00399,フランス,北・西ヨーロッパ,主要な法令（分野別）,国際私法,規則,ローマI規則（契約の準拠法、EU）,Regulation (EC) No 593/2008 (Rome I),https://eur-lex.europa.eu/eli/reg/2008/593/oj/eng,EUの規則。フランスにも直接適用される。国内の規定は民法典にある。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06806,S06422,フランス,北・西ヨーロッパ,主要な法令（分野別）,憲法,関連,憲法院に関する組織法（1958年）,Ordonnance n° 58-1067 portant loi organique sur le Conseil constitutionnel,https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006069199,,公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
 E06807,S06423,フランス,北・西ヨーロッパ,主要な法令（分野別）,裁判所・法曹,関連,司法官の身分に関する組織法（1958年）,Ordonnance n° 58-1270 relative au statut de la magistrature,https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006069212,,公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -3740,7 +3740,7 @@ E06824,S06440,フランス,北・西ヨーロッパ,裁判所と司法機関,,,�
 E06825,S06441,フランス,北・西ヨーロッパ,法令を調べる,,,条約データベース（外務省）,Base des traités et accords de la France,https://basedoc.diplomatie.gouv.fr/pages/traites/,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06826,S06442,フランス,北・西ヨーロッパ,英語で読む,,,憲法院 英語版,Conseil constitutionnel (English),https://www.conseil-constitutionnel.fr/en,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06827,S06443,フランス,北・西ヨーロッパ,英語で読む,,,国務院 英語版,Conseil d'État (English),https://www.conseil-etat.fr/en,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06828,S06444,フランス,北・西ヨーロッパ,用語を調べる,,,司法統計の用語・略語集（司法省、2024年版）,"Références statistiques justice, glossaire et sigles",https://www.justice.gouv.fr/sites/default/files/2024-12/RSJ2024_glossaire_sigles.pdf,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06828,S06444,フランス,北・西ヨーロッパ,用語集,,,司法統計の用語・略語集（司法省、2024年版）,"Références statistiques justice, glossaire et sigles",https://www.justice.gouv.fr/sites/default/files/2024-12/RSJ2024_glossaire_sigles.pdf,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06829,S06445,フランス,北・西ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所 判例検索（HUDOC、フランス関係）,HUDOC,https://hudoc.echr.coe.int/eng#{%22respondent%22:[%22FRA%22]},,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06830,S06446,フランス,北・西ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所 国別資料（英語）,Country profile,https://www.echr.coe.int/documents/d/echr/CP_France_ENG,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06831,S06447,フランス,北・西ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所判決の執行状況（欧州評議会）,Execution of judgments,https://www.coe.int/en/web/execution/france,,公式,無料,フランス語,要手動確認,2026-12-25,,2026-12-25
@@ -3962,7 +3962,7 @@ E06860,S06476,イタリア,南ヨーロッパ,国際・超国家の資料,,,欧�
 E06861,S06477,イタリア,南ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所判決の執行状況（欧州評議会）,Execution of judgments,https://www.coe.int/en/web/execution/italy,,公式,無料,イタリア語,要手動確認,2026-12-25,,2026-12-25
 E00405,S00388,イタリア,南ヨーロッパ,国際・超国家の資料,,,EU法令,EUR-Lex,https://eur-lex.europa.eu/homepage.html,,公式,無料,イタリア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00431,S00407,イタリア,南ヨーロッパ,国際・超国家の資料,,,EU司法裁判所,Court of Justice of the European Union,https://curia.europa.eu/,,公式,無料,イタリア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00441,S00411,イタリア,南ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,イタリア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00441,S00411,イタリア,南ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,イタリア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03877,S03572,キプロス,南ヨーロッパ,法令を調べる,,,法令・判例データベース CyLaw,CyLaw – Παγκύπριος Δικηγορικός Σύλλογος,https://www.cylaw.org/,全キプロス弁護士会。サイトの設定で自動閲覧が断られており、中身は未確認（2026-12-25）。,民間運営,無料,ギリシャ語（憲法上はトルコ語も）,題名照合済み,2026-12-25,,2026-12-25
 E03878,S03573,キプロス,南ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法,Το Σύνταγμα της Κυπριακής Δημοκρατίας,https://www.cylaw.org/nomoi/enop/non-ind/syntagma/full.html,統合版。,民間運営,無料,ギリシャ語（憲法上はトルコ語も）,題名照合済み,2026-12-25,,2026-12-25
 E03879,S03574,キプロス,南ヨーロッパ,主要な法令（分野別）,商法・会社,基本,会社法（第113章）,Ο περί Εταιρειών Νόμος – ΚΕΦ.113,https://www.cylaw.org/nomoi/enop/non-ind/0_113/full.html,統合版。,民間運営,無料,ギリシャ語（憲法上はトルコ語も）,題名照合済み,2026-12-25,,2026-12-25
@@ -4131,7 +4131,7 @@ E06893,S06509,スペイン,南ヨーロッパ,国際・超国家の資料,,,欧�
 E06894,S06510,スペイン,南ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所判決の執行状況（欧州評議会）,Execution of judgments,https://www.coe.int/en/web/execution/spain,,公式,無料,スペイン語,要手動確認,2026-12-25,,2026-12-25
 E00406,S00388,スペイン,南ヨーロッパ,国際・超国家の資料,,,EU法令,EUR-Lex,https://eur-lex.europa.eu/homepage.html,,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00432,S00407,スペイン,南ヨーロッパ,国際・超国家の資料,,,EU司法裁判所,Court of Justice of the European Union,https://curia.europa.eu/,,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00442,S00411,スペイン,南ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00442,S00411,スペイン,南ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03977,S03670,バチカン,南ヨーロッパ,法令を調べる,,,国の基本法（英語ページ）,Fundamental Laws of the State,https://www.vaticanstate.va/en/state-and-government/legislation-and-regulations/fundamental-laws-of-the-state.html,2000年、2023年、2026年の基本法。,公式,無料,イタリア語、ラテン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03978,S03671,バチカン,南ヨーロッパ,主要な法令（分野別）,憲法,基本,基本法（2026年7月31日）,Legge Fondamentale dello Stato della Città del Vaticano,https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/07/31/0611/01138.html,公布と同時に施行。,公式,無料,イタリア語、ラテン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03979,S03672,バチカン,南ヨーロッパ,主要な法令（分野別）,裁判所・法曹,基本,司法組織法（法律第351号、2020年）,Legge N. CCCLI sull’ordinamento giudiziario,https://www.vatican.va/content/francesco/it/motu_proprio/documents/papa-francesco-motu-proprio-20200313_legge-cccli-ordinamentogiudiziario.pdf,,公式,無料,イタリア語、ラテン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -4540,7 +4540,7 @@ E06926,S06542,ポーランド,中・東ヨーロッパ,国際・超国家の資�
 E06927,S06543,ポーランド,中・東ヨーロッパ,国際・超国家の資料,,,欧州人権裁判所判決の執行状況（欧州評議会）,Execution of judgments,https://www.coe.int/en/web/execution/poland,,公式,無料,ポーランド語,要手動確認,2026-12-25,,2026-12-25
 E00407,S00388,ポーランド,中・東ヨーロッパ,国際・超国家の資料,,,EU法令,EUR-Lex,https://eur-lex.europa.eu/homepage.html,,公式,無料,ポーランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00433,S00407,ポーランド,中・東ヨーロッパ,国際・超国家の資料,,,EU司法裁判所,Court of Justice of the European Union,https://curia.europa.eu/,,公式,無料,ポーランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00443,S00411,ポーランド,中・東ヨーロッパ,用語を調べる,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,ポーランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00443,S00411,ポーランド,中・東ヨーロッパ,用語集,,,EU用語データベース,IATE,https://iate.europa.eu/,,公式,無料,ポーランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04319,S03991,ボスニア・ヘルツェゴビナ,中・東ヨーロッパ,法令を調べる,,,上級代表事務所 刑事法の一覧,Criminal legislation,https://www.ohr.int/laws-of-bih/criminal-legislation/,国と構成体の刑事法。2026年8月までの記載がある。,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04320,S03992,ボスニア・ヘルツェゴビナ,中・東ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法（英訳）,Constitution of Bosnia and Herzegovina,https://www.ustavnisud.ba/public/down/USTAV_BOSNE_I_HERCEGOVINE_engl.pdf,憲法裁判所の掲載。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04321,S03993,ボスニア・ヘルツェゴビナ,中・東ヨーロッパ,主要な法令（分野別）,刑法,基本,刑法典（英訳、統合版）,Criminal Code of Bosnia and Herzegovina,https://tuzilastvobih.gov.ba/files/docs/zakoni/Criminal_Code_of_BH_-_Consolidated_text_47_14.pdf,検察庁の掲載。2014年までの改正。非公式の統合版。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -4686,7 +4686,7 @@ E00813,S00768,アメリカ合衆国（連邦）,北アメリカ,裁判所と司�
 E00814,S00769,アメリカ合衆国（連邦）,北アメリカ,裁判所と司法機関,,,司法省,Department of Justice,https://www.justice.gov/,,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00815,S00770,アメリカ合衆国（連邦）,北アメリカ,統計と制度の概説,,,連邦裁判所の統計報告書,Reports,https://www.uscourts.gov/data-news/reports,事件数、処理状況、倒産申立てなど。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00816,S00771,アメリカ合衆国（連邦）,北アメリカ,統計と制度の概説,,,連邦裁判所の役割と構造,Court Role and Structure,https://www.uscourts.gov/about-federal-courts/court-role-and-structure,裁判所自身による概説。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00817,S00772,アメリカ合衆国（連邦）,北アメリカ,用語を調べる,,,法律用語集,Glossary of Legal Terms,https://www.uscourts.gov/glossary,連邦裁判所。英語による説明。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00817,S00772,アメリカ合衆国（連邦）,北アメリカ,用語集,,,法律用語集,Glossary of Legal Terms,https://www.uscourts.gov/glossary,連邦裁判所。英語による説明。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00818,S00773,アメリカ合衆国（連邦）,北アメリカ,参考資料（法令ではないもの）,,,統一商事法典,Uniform Commercial Code,https://www.uniformlaws.org/acts/ucc,モデル法であり、それ自体は法律ではない。効力をもつのは各州が採択した法律。,参考資料,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00819,S00774,アメリカ合衆国（連邦）,北アメリカ,参考資料（法令ではないもの）,,,統一商事法典の条文,"UCC, Legal Information Institute",https://www.law.cornell.edu/ucc,コーネル大学。,参考資料,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00820,S00775,アメリカ合衆国（連邦）,北アメリカ,参考資料（法令ではないもの）,,,リステイトメント,American Law Institute,https://www.ali.org/,学識団体による判例法の整理。法律ではない。,参考資料,一部有料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
@@ -4758,7 +4758,7 @@ E00845,S00798,カナダ,北アメリカ,立法資料と官報,,,官報,Canada Ga
 E00846,S00799,カナダ,北アメリカ,立法資料と官報,,,議案検索,LEGISinfo,https://www.parl.ca/legisinfo/en/bills,,公式,無料,英語・フランス語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00847,S00800,カナダ,北アメリカ,裁判所と司法機関,,,最高裁判所,Supreme Court of Canada,https://www.scc-csc.ca/,,公式,無料,英語・フランス語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00848,S00801,カナダ,北アメリカ,統計と制度の概説,,,裁判所統計,Courts statistics,https://www.statcan.gc.ca/en/subjects-start/crime_and_justice/courts,カナダ統計局。,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00849,S00802,カナダ,北アメリカ,用語を調べる,,,二法系の用語調整,Bijuralism in Canada: Terminology,https://www.justice.gc.ca/eng/rp-pr/csj-sjc/harmonization/hfl-hlf/b4-f4/bf4.pdf,英米法と大陸法、英仏2言語の用語。司法省。,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E00849,S00802,カナダ,北アメリカ,用語集,,,二法系の用語調整,Bijuralism in Canada: Terminology,https://www.justice.gc.ca/eng/rp-pr/csj-sjc/harmonization/hfl-hlf/b4-f4/bf4.pdf,英米法と大陸法、英仏2言語の用語。司法省。,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04402,S04070,カナダ,北アメリカ,主要な法令（分野別）,行政法・行政訴訟,関連,連邦裁判所法（行政の司法審査を含む）,Federal Courts Act,https://laws-lois.justice.gc.ca/eng/acts/F-7/FullText.html,,公式,無料,英語・フランス語,題名照合済み,2026-12-25,,2026-12-25
 E04403,S04071,カナダ,北アメリカ,主要な法令（分野別）,国際私法,関連,国家免除法,State Immunity Act,https://laws-lois.justice.gc.ca/eng/acts/S-18/page-1.html,準拠法と外国判決の承認は、おもに州法による。,公式,無料,英語・フランス語,題名照合済み,2026-12-25,,2026-12-25
 E06982,S06598,カナダ,北アメリカ,主要な法令（分野別）,憲法,基本,カナダ人権法,Canadian Human Rights Act,https://laws-lois.justice.gc.ca/eng/acts/H-6/,,公式,無料,英語・フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -5283,7 +5283,7 @@ E04830,S04467,プエルトリコ,中央アメリカ・カリブ,主要な法令�
 E04831,S04468,プエルトリコ,中央アメリカ・カリブ,主要な法令（分野別）,裁判所・法曹,基本,裁判所法（2003年201号）,Ley de la Judicatura,https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Judicatura/201-2003.pdf,,公式,無料,スペイン語・英語,題名照合済み,2026-12-25,,2026-12-25
 E04832,S04469,プエルトリコ,中央アメリカ・カリブ,判例を調べる,,,最高裁判所の判決（2020年）,Decisiones del Tribunal Supremo 2020,https://poderjudicial.pr/tribunal-supremo/decisiones-del-tribunal-supremo/decisiones-del-tribunal-supremo-2020/,,公式,無料,スペイン語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04833,S04470,プエルトリコ,中央アメリカ・カリブ,立法資料と官報,,,立法局,Oficina de Servicios Legislativos,https://www.oslpr.org/,,公式,無料,スペイン語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E04834,S04471,プエルトリコ,中央アメリカ・カリブ,用語を調べる,,,司法用語集,Glosario de términos jurídicos,https://poderjudicial.pr/educacion-a-la-comunidad/glosario-de-terminos-juridicos-y-conceptos-relacionados-al-poder-judicial/,,公式,無料,スペイン語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E04834,S04471,プエルトリコ,中央アメリカ・カリブ,用語集,,,司法用語集,Glosario de términos jurídicos,https://poderjudicial.pr/educacion-a-la-comunidad/glosario-de-terminos-juridicos-y-conceptos-relacionados-al-poder-judicial/,,公式,無料,スペイン語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04835,S04472,プエルトリコ,中央アメリカ・カリブ,主要な法令（分野別）,商法・会社,関連,会社一般法（2009年法律164号、改正織込み）,Ley General de Corporaciones,https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Corporaciones%20Privadas/164-2009/164-2009.pdf,,公式,無料,スペイン語・英語,題名照合済み,2026-12-25,,2026-12-25
 E04836,S04473,プエルトリコ,中央アメリカ・カリブ,主要な法令（分野別）,裁判所・法曹,規則,司法府の法律と規則,Leyes y Reglamentos del Poder Judicial,https://poderjudicial.pr/leyes-y-reglamentos-de-la-rama-judicial/,,公式,無料,スペイン語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04837,S04474,プエルトリコ,中央アメリカ・カリブ,主要な法令（分野別）,労働,関連,不当解雇に関する法律（1976年法律80号、改正織込み）,Ley Sobre Despidos Injustificados,https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Trabajo/80-1976/80-1976.pdf,,公式,無料,スペイン語・英語,題名照合済み,2026-12-25,,2026-12-25
@@ -6199,7 +6199,7 @@ E05543,S05162,フランス領ポリネシア,オセアニア,立法資料と官�
 E05544,S05163,フランス領ポリネシア,オセアニア,立法資料と官報,,,議会 可決した国の法律のニュース（例）,Onze lois du pays adoptées,https://www.assemblee.pf/actualite/article/onze-lois-du-pays-adoptees-lors-de-la-5eme-seance-de-la-session-administrative/9361,リンクは記事の例。,公式,無料,フランス語・タヒチ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05545,S05164,フランス領ポリネシア,オセアニア,参考資料（法令ではないもの）,,,統治機構の案内,Les institutions de la Polynésie française,https://lexpol.cloud.pf/LexpolInstitutions.php,Lexpol。,公式,無料,フランス語・タヒチ語,題名照合済み,2026-12-25,,2026-12-25
 E05546,S05165,フランス領ポリネシア,オセアニア,法令を調べる,,,法典の一覧（Lexpol）,Lexpol – Les codes,https://lexpol.cloud.pf/LexpolAfficheCodes.php,,公式,無料,フランス語・タヒチ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05547,S05166,フランス領ポリネシア,オセアニア,用語を調べる,,,法律用語集（Lexpol）,Lexpol – Lexique des termes juridiques,https://lexpol.cloud.pf/LexpolAfficheLexique.php,,公式,無料,フランス語・タヒチ語,題名照合済み,2026-12-25,,2026-12-25
+E05547,S05166,フランス領ポリネシア,オセアニア,用語集,,,法律用語集（Lexpol）,Lexpol – Lexique des termes juridiques,https://lexpol.cloud.pf/LexpolAfficheLexique.php,,公式,無料,フランス語・タヒチ語,題名照合済み,2026-12-25,,2026-12-25
 E05548,S05167,フランス領ポリネシア,オセアニア,主要な法令（分野別）,行政法・行政訴訟,関連,環境法典,Code de l'environnement,https://www.service-public.pf/diren/partager/code/,環境局。確認日には自動の閲覧を受け付けなかった。,公式,無料,フランス語・タヒチ語,要手動確認,2026-12-25,,2026-12-25
 E05549,S05168,フランス領ポリネシア,オセアニア,主要な法令（分野別）,商法・会社,参考,商事・会社・競争に関する法令の一覧,"Droit commercial, sociétés, concurrence et relations entre professionnels",https://www.service-public.pf/dgae/reglementations/textes-reglementaires/droit-commercial-societes-concurrence-et-relations-entre-professionnels/,経済総局。確認日には自動の閲覧を受け付けなかった。,公式,無料,フランス語・タヒチ語,要手動確認,2026-12-25,,2026-12-25
 E05550,S05169,マーシャル諸島,オセアニア,法令を調べる,,,ニティジェラの法律（題名順）,Acts of Nitijela – by Title,https://www.rmiparliament.org/cms/legislation/acts-of-nitijela/by-title.html,議会。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
