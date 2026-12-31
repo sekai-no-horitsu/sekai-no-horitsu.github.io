@@ -1,27 +1,35 @@
-name: 誤りや情報源を知らせる
-description: リンク切れ、法令の改正、訳語や説明の誤り、載せるべき情報源など
-title: "誤りの連絡："
+name: 誤りや情報源を知らせる / Report an error or a source
+description: リンク切れ、法令の改正、訳語や説明の誤り、載せるべき情報源など / Broken links, amended laws, wrong translations or descriptions, sources to add
+title: "誤りの連絡 / Report: "
 body:
   - type: markdown
     attributes:
       value: |
         この投稿は、アカウント名とともに誰にでも見えます。氏名、連絡先、法律相談は書かないでください。お返事を約束するものではありません。
+
+        Your post and account name are visible to everyone. Please do not write names, contact details or requests for legal advice. We do not promise a reply. You may write in any language.
   - type: dropdown
     id: kind
     attributes:
-      label: 種類
-      options: [リンク切れ, 法令の改正・廃止, 翻訳・説明の誤り, 新しい情報源の提案, 分類の誤り, その他]
+      label: 種類 / Type
+      options:
+        - リンク切れ / Broken link
+        - 法令の改正・廃止 / Law amended or repealed
+        - 翻訳・説明の誤り / Error in translation or description
+        - 新しい情報源の提案 / Source to add
+        - 分類の誤り / Wrong classification
+        - その他 / Other
     validations: {required: true}
   - type: input
     id: page
-    attributes: {label: 対象のページ, description: サイトのページから開くと自動で入る}
+    attributes: {label: 対象のページ / Page, description: サイトのページから開くと自動で入る / Filled in if you came from a page of the site}
   - type: input
     id: source
-    attributes: {label: 対象の資料, description: 番号（Sで始まるもの）か名称}
+    attributes: {label: 対象の資料 / Source, description: 番号（Sで始まるもの）か名称 / Its number (starting with S) or name}
   - type: textarea
     id: detail
-    attributes: {label: 気づいたこと}
+    attributes: {label: 気づいたこと / What you noticed}
     validations: {required: true}
   - type: textarea
     id: basis
-    attributes: {label: 正しい内容とその根拠, description: 公式サイトのアドレスなど}
+    attributes: {label: 正しい内容とその根拠 / Correct information and its basis, description: 公式サイトのアドレスなど / For example, the address of an official site}
