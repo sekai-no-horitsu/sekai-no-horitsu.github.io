@@ -28,6 +28,8 @@ const pages=[];const page=(f,title,desc,body,{nav='',js=[],head=''}={})=>pages.p
 // トップ
 const row='あかさたなはまやらわ',rowOf=c=>{const n=c.normalize('NFD')[0].replace(/[ぁぃぅぇぉっゃゅょ]/,x=>'あいうえおつやゆよ'['ぁぃぅぇぉっゃゅょ'.indexOf(x)]);let r='あ';for(const x of row)if(n>=x)r=x;return r};
 const kana=Object.entries(Object.groupBy(root.toSorted((a,b)=>J[a].yomi.localeCompare(J[b].yomi,'ja')),k=>rowOf(J[k].yomi)));
+// アメリカの州は、北アメリカの一覧のすぐ下に置く。公開状況の升は付けず、各州のページと比較表に任せる
+const USL=`<div class="usl" id="us-list"><h4 class="rh">アメリカの州<a href="us-states.html">51法域の比較表</a></h4><p class="cap">契約、家族、相続、会社、刑事の法は、多くが州法による。</p>${G.state_regions.map((n,i)=>`<div class="f"><h5>${e(n)}</h5><div class="chips tight">${G.states.filter(s=>s.r===i).sort((a,b)=>J[a.j].yomi.localeCompare(J[b.j].yomi,'ja')).map(s=>`<a href="${h(s.j)}">${e(s.ja)}</a>`).join('')}</div></div>`).join('')}</div>`;
 page('index','世界の法律｜各国の法令・判例・官報の公式リンク集',`${root.length}の国と地域、アメリカの全50州とワシントンD.C.の法令、判例、官報などの公式サイトへ、日本語の案内からたどるリンク集。`,
 `<div class="hero"><div><h1>世界の法律を、公式の原典から調べる</h1>
 <p class="lead">法令、判例、官報の公式サイトへ、日本語の案内から直接たどるためのリンク集。</p>
@@ -36,9 +38,8 @@ page('index','世界の法律｜各国の法令・判例・官報の公式リン
 <section id="globe" aria-label="地球儀から探す"><div class="g" id="g"><nav class="g-reg" aria-label="地域の一覧へ"><h3>地域から探す</h3><ul>${region.map(([n],i)=>`<li><a href="#r-${i+1}">${e(n)}</a></li>`).join('')}</ul></nav></div><p class="cap">地図は<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>（パブリックドメイン）による。国境の線、色、呼び方は、国家の承認や領土の帰属についての立場を示すものではない。帰属に争いのある地域は、どの国にも割り当てず灰色で示す。</p></section>
 <div class="two"><section><h2>法律分野から探す</h2><div class="chips tight">${chips()}</div></section><section><h2>資料の種類から探す</h2><div class="chips tight">${chips2()}</div></section></div>
 <section id="area"><h2 class="rh">地域別の一覧<a href="openness.html">公開状況の比較表</a></h2><p>国名の横の7つの升は、法情報の公開状況を示す。左から、${G.cols.map((c,i)=>`<b>${SHORT[i]}</b> ${e(c)}`).join('、')}。</p>${legend}<p class="cap">「未調査」は、このサイトがまだ確かめていないという意味で、非公開という意味ではない。</p>
-${region.map(([n,ks],i)=>`<h3 class="rh rg" id="r-${i+1}">${e(n)}<a href="${regH(n)}">この地域の比較表</a></h3><ul class="wl"><li class="hd" aria-hidden="true"><span></span>${SH}</li><li class="hd h2" aria-hidden="true"><span></span>${SH}</li>${ks.map(k=>`<li><a href="${h(k)}">${e(J[k].ja)}</a>${strip(k)}</li>`).join('')}</ul>`).join('')}</section>
-<section id="kana"><h2>五十音順の一覧</h2>${kana.map(([r,ks])=>`<div class="f"><h3>${r}行</h3><div class="chips tight">${ks.map(k=>`<a href="${h(k)}">${e(J[k].ja)}</a>`).join('')}</div></div>`).join('')}</section>
-<section><h2>アメリカは州ごとに見る</h2><p>契約、家族、相続、会社、刑事の法は、多くが州法による。50州とワシントンD.C.を、州憲法から裁判所までの6項目で並べた。</p><div class="chips"><a href="us-states.html">51法域の比較表を開く</a></div></section>`,{nav:'index',js:['norm.js','app.js']});
+${region.map(([n,ks],i)=>`<h3 class="rh rg" id="r-${i+1}">${e(n)}<a href="${regH(n)}">この地域の比較表</a></h3><ul class="wl"><li class="hd" aria-hidden="true"><span></span>${SH}</li><li class="hd h2" aria-hidden="true"><span></span>${SH}</li>${ks.map(k=>`<li><a href="${h(k)}">${e(J[k].ja)}</a>${strip(k)}</li>`).join('')}</ul>${ks.includes('us')?USL:''}`).join('')}</section>
+<section id="kana"><h2>五十音順の一覧</h2>${kana.map(([r,ks])=>`<div class="f"><h3>${r}行</h3><div class="chips tight">${ks.map(k=>`<a href="${h(k)}">${e(J[k].ja)}</a>`).join('')}</div></div>`).join('')}</section>`,{nav:'index',js:['norm.js','app.js']});
 // 地域
 for(const[n,ks]of region)page('region-'+RS[n],`${n}の法令・判例・官報の公開状況｜${S}`,`${n}の${ks.length}の国と地域（${ks.slice(0,4).map(k=>J[k].ja).join('、')}など）について、法令、官報、判例の公式サイトの公開状況を比べる。`,
 `${crumb([['./','国と地域']])}<h1>${e(n)}の法情報</h1><p class="lead">${ks.length}の国と地域について、法令、官報、判例などが公式サイトでどこまで公開されているかを並べた。</p>${opTable(ks)}<p class="cap">五十音順。${opNote} <a href="openness.html?r=${encodeURIComponent(n)}">項目で絞り込む</a></p>
@@ -135,7 +136,7 @@ ${f==='index'?TAGS:''}<meta property="og:title" content="${e(ti)}"><meta propert
 <div class="trial"><div class="w">第${G.version}版。リンクの選定と照合、訳語、説明はAIによるもので、専門家の監修は受けていません。内容はリンク先の原典でお確かめください。</div></div>
 <main class="w" id="m">${body}</main>
 <footer><div class="w"><p>法令名と機関名の日本語は仮訳です。法的助言ではありません。ページが開けることは、その法令が現行であることを意味しません。更新日 ${jd(DATE)}。</p><p><a href="${ISS}&amp;page=${encodeURIComponent(url(f))}" target="_blank" rel="noopener">このページの誤りを知らせる（GitHub）</a>　<a href="about.html#contact">投稿の前に</a>　<a href="about.html#analytics">アクセス解析について</a></p></div></footer>
-${js.map(x=>`<script src="${x}"></script>`).join('')}${f==='index'?`<script type="module">const g=document.getElementById('g'),old=g.innerHTML;new IntersectionObserver(async(e,o)=>{if(!e.some(x=>x.isIntersecting))return;o.disconnect();try{const{mount}=await import('./globe/globe-ui.js');await mount(g,{data:'jurisdictions.json',map:'globe/',site:'',find:false,regions:${JSON.stringify(region.map(([n],i)=>[n,'#r-'+(i+1)]))},more:[['五十音順の一覧','#kana'],['アメリカの州','us-states.html']]})}catch(x){console.error(x);g.innerHTML='<p>地球儀を表示できなかった。</p>'+old}},{rootMargin:'200px'}).observe(g)</script><script>{const M=${HM},f=()=>{const p=M[location.hash.slice(1)];if(p)location.replace(p+'.html')};addEventListener('hashchange',f);f()}</script>`:''}</body></html>
+${js.map(x=>`<script src="${x}"></script>`).join('')}${f==='index'?`<script type="module">const g=document.getElementById('g'),old=g.innerHTML;new IntersectionObserver(async(e,o)=>{if(!e.some(x=>x.isIntersecting))return;o.disconnect();try{const{mount}=await import('./globe/globe-ui.js');await mount(g,{data:'jurisdictions.json',map:'globe/',site:'',find:false,regions:${JSON.stringify(region.map(([n],i)=>[n,'#r-'+(i+1)]))},more:[['五十音順の一覧','#kana'],['アメリカの州','#us-list']]})}catch(x){console.error(x);g.innerHTML='<p>地球儀を表示できなかった。</p>'+old}},{rootMargin:'200px'}).observe(g)</script><script>{const M=${HM},f=()=>{const p=M[location.hash.slice(1)];if(p)location.replace(p+'.html')};addEventListener('hashchange',f);f()}</script>`:''}</body></html>
 `)}
 // ほかの機能が読むデータ
 const jd2=[...L.map(l=>l.checked)].sort();

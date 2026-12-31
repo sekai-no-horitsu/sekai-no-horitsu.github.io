@@ -92,6 +92,7 @@ main:has(>.hero){padding-top:clamp(20px,2.6vw,32px)}
 .two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 56px}
 @media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
 nav .lang{border:1px solid;padding:0 12px;min-height:36px;margin-block:6px}
+.usl{margin-top:34px;scroll-margin-top:12px}.usl h4{margin:0;font:700 18px/1.4 "Zen Old Mincho","Yu Mincho",serif}.usl h5{margin:0;font-size:15px;line-height:44px}.usl .f{padding-block:4px}@media(min-width:701px){.usl .f{grid-template-columns:5em 1fr}}
 /* 英語版だけの見た目 */
 .top3 a>span{display:inline}.top3 a>span+span::before{content:" "}
 .mx td>span{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;padding-inline:4px}
