@@ -91,3 +91,4 @@ main:has(>.hero){padding-top:clamp(20px,2.6vw,32px)}
 .hero+#globe{margin-top:24px}.hero+#globe .g{margin-top:0}
 .two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 56px}
 @media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+nav .lang{border:1px solid;padding:0 12px;min-height:36px;margin-block:6px}

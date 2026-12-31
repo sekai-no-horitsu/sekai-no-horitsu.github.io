@@ -1,0 +1,4 @@
+/* 英語版だけの見た目 */
+.top3 a>span{display:inline}.top3 a>span+span::before{content:" "}
+.mx td>span{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;padding-inline:4px}
+.facts dt{flex:none}

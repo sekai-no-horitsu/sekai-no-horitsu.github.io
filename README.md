@@ -2,7 +2,7 @@
 
 法令、判例、官報などの公式サイトへのリンクを、国と地域ごとに同じ型で並べた日本語の案内。あわせて、世界の法情報の公開状況とその変化を記録する。
 
-サイト：https://sekai-no-horitsu.github.io/
+サイト：https://sekai-no-horitsu.github.io/　英語版：https://sekai-no-horitsu.github.io/en/
 
 - `data/`：今のデータ（情報源、掲載、法域、公開状況）
 - `history/`：変更記録
@@ -14,6 +14,7 @@
 - `globe/`：地球儀の部品（地図はNatural Earth、パブリックドメイン）
 - `tools/`：組み立てと点検のプログラム
 - `世界の法律（最新版）リンク一覧.csv`：全リンクの一覧
+- `en/`：英語版。`tools/en/en.mjs` が同じ `data/` と対訳表から作る
 - 直下のHTML：`tools/build.mjs` が `data/` から作るページ
 
 リンクの選定と照合、訳語、説明はAIによる。専門家の監修は受けていません。法的助言ではありません。件数と確認状況の内訳は、サイトの「このサイトについて」にある。

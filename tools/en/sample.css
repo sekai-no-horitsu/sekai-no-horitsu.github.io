@@ -1,0 +1,7 @@
+/* 見本だけの部品 */
+.pv{background:#fff4cf;color:#2a2200;font-size:14px;border-bottom:1px solid #d9c36a}.pv .w{padding-block:10px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}
+/* 英語版だけの見た目 */
+nav .lang{border:1px solid;padding:0 12px;min-height:36px;margin-block:6px}
+.top3 a>span{display:inline}.top3 a>span+span::before{content:" "}
+.mx td>span{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;padding-inline:4px}
+.facts dt{flex:none}

@@ -110,7 +110,8 @@ const uS=[...new Map(L.map(l=>[l.src,l])).values()],ng=uS.filter(l=>l.status==='
 page('about',`このサイトについて｜${S}`,'掲載の基準、リンクの確認方法、確認状況の意味、更新履歴。',read('tools/about.html').replaceAll('{{REPO}}',REPO).replace('{{内訳}}',Object.keys(STS).map(s=>`<tr><td><b>${s}</b></td><td>${nf(uS.filter(l=>l.status===s).length)}</td></tr>`).join('')).replace('{{要手動}}',[...region.flatMap(([,ks])=>ks.flatMap(nest)),...st].filter(k=>ngj.has(k)).map(k=>`<a href="${h(k)}">${e(J[k].ja)}（${uniq(ngj.get(k))}）</a>`).join('')).replaceAll('{{件数}}',nf(total)).replaceAll('{{国}}',root.length),{nav:'about'});
 // 書き出し
 const NAV=[['index','./','国と地域'],['topics','topics.html','分野'],['openness','openness.html','公開状況'],['search','search.html','検索'],['reports','reports.html','観測記録'],['about','about.html','このサイトについて']];
-const url=f=>f==='index'?BASE:BASE+f+'.html',keep=new Set(pages.map(x=>x[0]+'.html'));
+// 英語版は en/ に同じ名前で置く（tools/en/en.mjs）
+const url=f=>f==='index'?BASE:BASE+f+'.html',enU=f=>BASE+'en/'+(f==='index'?'':f+'.html'),keep=new Set(pages.map(x=>x[0]+'.html'));
 for(const f of fs.readdirSync(ROOT))if(f.endsWith('.html')&&!keep.has(f))fs.rmSync(p(f));
 const HM=JSON.stringify(Object.fromEntries([...K.map(k=>[k,k]),['cross','topics'],['states','us-states'],['search','search'],['about','about'],...G.fields.map((f,i)=>['field-'+(i+1),'field-'+FS[f]]),...G.regions.map((r,i)=>['region-'+(i+1),'region-'+RS[r]]),...Object.entries(TS).map(([k,v])=>['sec-'+k,v[0]])]));
 // 検索サイトの確認用タグ。サイトの名前（構造化データ）は、住所の直下に置いたときだけ効くので、そのときだけ出す
@@ -124,11 +125,12 @@ for(const[f,ti,de,body,nav,js]of pages){fs.writeFileSync(p(f+'.html'),`<!DOCTYPE
 <title>${e(ti)}</title>
 ${MS}<meta name="description" content="${e(de)}">
 <link rel="canonical" href="${url(f)}">
+<link rel="alternate" hreflang="ja" href="${url(f)}"><link rel="alternate" hreflang="en" href="${enU(f)}">
 ${f==='index'?TAGS:''}<meta property="og:title" content="${e(ti)}"><meta property="og:description" content="${e(de)}"><meta property="og:url" content="${url(f)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${S}"><meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap">
 <link rel="stylesheet" href="style.css">${f==='index'?'<link rel="stylesheet" href="globe/globe.css">':''}
 </head><body data-repo="${REPO}"><a class="skip" href="#m">本文へ</a>
-<header><div class="w"><a class="name" href="./">世界の法律<small>各国の法令・判例・官報の公式リンク集</small></a><nav id="nav" aria-label="サイト全体">${NAV.map(([k,u,n])=>`<a href="${u}"${k===nav?' aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header>
+<header><div class="w"><a class="name" href="./">世界の法律<small>各国の法令・判例・官報の公式リンク集</small></a><nav id="nav" aria-label="サイト全体">${NAV.map(([k,u,n])=>`<a href="${u}"${k===nav?' aria-current="page"':''}>${n}</a>`).join('')}<a class="lang" lang="en" hreflang="en" href="en/${f==='index'?'':f+'.html'}">English</a></nav></div></header>
 <div class="trial"><div class="w">第${G.version}版。リンクの選定と照合、訳語、説明はAIによるもので、専門家の監修は受けていません。内容はリンク先の原典でお確かめください。</div></div>
 <main class="w" id="m">${body}</main>
 <footer><div class="w"><p>法令名と機関名の日本語は仮訳です。法的助言ではありません。ページが開けることは、その法令が現行であることを意味しません。更新日 ${jd(DATE)}。</p><p><a href="${ISS}&amp;page=${encodeURIComponent(url(f))}" target="_blank" rel="noopener">このページの誤りを知らせる（GitHub）</a>　<a href="about.html#contact">投稿の前に</a>　<a href="about.html#analytics">アクセス解析について</a></p></div></footer>
@@ -143,6 +145,6 @@ fs.writeFileSync(p('search.json'),JSON.stringify({sections:SEC,fields:G.fields,s
 const q=x=>/[",\n]/.test(x=String(x??''))?`"${x.replace(/"/g,'""')}"`:x;
 const rg=k=>J[k].region||(J[k].p?rg(J[k].p):'');
 fs.writeFileSync(p(CSVN),'\ufeff'+[['掲載ID','情報源ID','法域','地域','区分','分野','位置づけ','日本語名（仮訳）','原語名','URL','説明','公式か','料金','言語','確認状況','最終確認日','最終接続成功日','初回収録日'],...SL.map(l=>[l.id,l.src,J[l.j].ja,rg(l.j),SEC[l.sec],l.field,l.role,l.ja,l.orig,l.url,l.note,l.off,l.fee,l.lang,l.status,l.checked,l.ok,SRC.get(l.src).first])].map(r=>r.map(q).join(',')).join('\r\n')+'\r\n');
-fs.writeFileSync(p('sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([f])=>`<url><loc>${url(f)}</loc><lastmod>${DATE}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(p('sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.flatMap(([f])=>[url(f),enU(f)]).map(u=>`<url><loc>${u}</loc><lastmod>${DATE}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 if(keep.size!==pages.length)throw Error('同じアドレスのページが二つある');
 console.log(pages.length+'ページ',nf(total)+'件',DATE);
